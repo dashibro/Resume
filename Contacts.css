@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body{
+    font-family: "poppins";
+    margin: 0;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -ms-overflow-style: none;
+    background-image: url(Copilot_20260701_002926.png);
+    background-color: black;
+    backdrop-filter: blur(20px);
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+/* Home Page*/
+
+.img{
+    width: 400px;
+    height: 400px;
+    background-color: transparent;
+    border: 5px solid transparent;
+    border-radius: 500px;
+    transition: 0.5ms ease;
+    position: relative;
+    left: 11100px;
+    top: 30px;
+}
+
+.dp{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border: 10px solid black;
+    border-radius: 50%;
+    position: relative;
+    left: 900px;
+    top: -1050px;
+    
+}
+
+.name{
+    color: skyblue;
+    position: relative;
+    top: -300px;
+    left: 100px;
+    font-size: 50px;
+    transition: 0.5s ease;
+    animation: fadeIn 1s ease-in;
+}
+
+.name:hover{
+    top: -310px;
+}
+/* 
+.job-title{
+    color: gray;
+    position: relative;
+    top: -370px;
+    left: 120px;
+    font-size: 50px;
+    transition: 0.5s ease;
+    animation: fadeIn 1s ease-in;
+}
+
+.job-title:hover{
+    top:-380px;
+} */
+
+.summary-title{
+    color: white;
+    position: relative;
+    top: -360px;
+    left: 120px;
+    font-size: 25px;
+    transition: 0.5s ease;
+    animation: fadeIn 1s ease-in;
+}
+
+.summary-title:hover{
+    top: -370px;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.download-button{
+    width: 300px;
+    height: 80px;
+    border: none;
+    border-radius: 50px;
+    background-color: darkblue;
+    color: white;
+    font-size: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.download-button:hover{
+    transform: scale(1.05);
+}
+
+.download-button:active{
+    transform: scale(0.97);
+}
+
+.download1{
+    position: relative;
+    top: -670px;
+    left: 250px;
+}
+
+.info{
+    color:skyblue;
+    position: relative;
+    top: -150px;
+    left: 150px;
+    font-size: 55px;
+    transition: 0.5s ease;
+}
+
+.info:hover{
+    top: -160px;
+}
+
+.content{
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+        transform: translateY(-100px);
+}
+
+.content button{
+     width: 200px;
+        height: 150px;
+        background-color: black;
+        color: white;
+        border: 5px solid white;
+        border-radius: 10px;
+        font-size: 25px;
+        transition: 0.5s ease;
+}
+
+.content button:hover{
+     border: 5px solid skyblue;
+    color: skyblue;
+    transform: translateY(-20px);
+    box-shadow: 
+    0 0 25px rgba(30, 144, 255, 0.8),   
+    0 0 50px rgba(30, 144, 255, 0.6),   
+    0 0 80px rgba(30, 144, 255, 0.4);
+}
+
+.content button:active{
+    transform: translateY(+10px);
+    box-shadow: none;
+}
+
+.content2{
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+        transform: translateY(-00px);
+}
+
+.content2 button{
+     width: 200px;
+        height: 150px;
+        background-color: black;
+        color: white;
+        border: 5px solid white;
+        border-radius: 10px;
+        font-size: 25px;
+        transition: 0.5s ease;
+}
+
+.content2 button:hover{
+     border: 5px solid skyblue;
+    color: skyblue;
+    transform: translateY(-20px);
+    box-shadow: 
+    0 0 25px rgba(30, 144, 255, 0.8),   
+    0 0 50px rgba(30, 144, 255, 0.6),   
+    0 0 80px rgba(30, 144, 255, 0.4);
+}
+
+.content2 button:active{
+    transform: translateY(+10px);
+    box-shadow: none;
+}
+
+
+.download2{
+    position: relative;
+    top: 100px;
+    left: 600px;
+    width: 500px;
+    height: 80px;
+    border: 5px solid blue;
+    border-radius: 50px;
+    background-color: black;
+    color: blue;
+    font-size: 25px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease, background-color 0.5s ease;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.download2:hover{
+    transform: scale(1.05);
+    background-color: darkblue;
+    color: white;
+    border: none;
+}
+
+.download2:active{
+    transform: scale(0.97);
+}
+
+
+
+.invicible{
+    background-color: transparent;
+    position: relative;
+    top: 200px;
+}
